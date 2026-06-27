@@ -1,0 +1,37 @@
+:root {
+  color-scheme: dark;
+  background: #061315;
+  font-family:
+    "Courier New",
+    "Lucida Console",
+    monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(20, 216, 142, 0.08) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(20, 216, 142, 0.08) 1px, transparent 1px),
+    #061315;
+  background-size: 32px 32px;
+}
+
+#app {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  box-shadow: 0 0 36px rgba(42, 244, 166, 0.22);
+}
